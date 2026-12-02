@@ -1,6 +1,6 @@
 ## Hey 👋
 
-I'm Filippa, a software engineer, based in Athens, Greece.
+I'm Philippa, an aspiring software engineer, based in Athens, Greece.
 ---
 
 ### Tools & Tech
